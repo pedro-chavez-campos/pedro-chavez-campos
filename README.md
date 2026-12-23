@@ -1,41 +1,42 @@
-# Olá, eu sou o Pedro Chavez Campos 👋
+# Hi, I'm Pedro Chavez Campos 👋
 
-**Estudante de Ciência da Computação e BC&T (UFABC - Noturno) | Dados, Automação, IA e Suporte de TI**
+[![Portuguese](https://img.shields.io/badge/README-Portugu%C3%AAs-009739?style=flat-square)](README.pt-BR.md)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-pedro--chavez--campos-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedro-chavez-campos/)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:pedrocampos2005@gmail.com)
 
-São Bernardo do Campo, SP · Disponibilidade integral em horário comercial para estágio
+**Computer Science & BCT Student (UFABC - Evening) | Data Analysis, Python/Bash Automation, AI & IT Support**
 
-> *Computer Science & Science and Technology student at UFABC (Brazil) focused on Data Analysis, Python/Bash Automation, and IT Support. Available for internships and small remote freelance tasks (Python/pandas, CSV/Excel cleanup, Bash scripting, pytest).*
+São Bernardo do Campo, SP, Brazil · Open to **internships** and **remote freelance tasks** (USD/BRL)
 
 ---
 
-## Sobre mim
+## What I Can Help You With (Freelance Services)
 
-- Concluindo o **Bacharelado em Ciência e Tecnologia (BC&T)** (previsão: 12/2027) e iniciando **Ciência da Computação** (Noturno, previsão: 12/2029) na **UFABC**.
-- Experiência corporativa prévia (B2B) na **Atento** atuando com **Qualidade de Dados (Data Quality)**, validação de registros, controles em Excel e suporte técnico a sistemas internos.
-- Gosto de resolver problemas práticos com scripts, análise de dados e automação de tarefas repetitivas.
+- **CSV / Excel cleaning, decimal normalization & batch automation** (`Python`, `pandas`, `Bash`)
+- **Statistical summaries, curve fitting & Matplotlib charts** (`NumPy`, `SciPy`, `Matplotlib`)
+- **Python scripts & `pytest` unit test suites** (plus auditing AI-generated code)
+- **Small HTML/CSS edits & technical troubleshooting** (Windows, Linux, hardware)
 
-## Tecnologias e Ferramentas
+## Featured Projects
 
-- **Dados e Automação:** Python (`pandas`, `NumPy`, `pytest`), SQL, Excel, Power BI, Linux/Bash (`sed`, `grep`, `awk`, `paste`)
-- **Programação e Web:** Python, C, HTML, CSS, Git
-- **Sistemas e Suporte:** Windows, hardware, periféricos, redes e troubleshooting
+1. **[bash-csv-etl-pipeline](https://github.com/pedro-chavez-campos/bash-csv-etl-pipeline)** — `Linux` `Bash` `ETL`  
+   Safe, delimiter-aware CSV inspection & decimal normalization CLI (runnable demo included) + Unix pipelines processing 16.8 MB CSVs and 300 records.
+2. **[emg-signal-stats-python](https://github.com/pedro-chavez-campos/emg-signal-stats-python)** — `Python` `pandas` `NumPy` `pytest`  
+   Vectorized CSV signal statistics CLI (no loops) with a **runnable 6-test `pytest` suite** and sample CSV fixture.
+3. **[curve-fitting-regression-scipy](https://github.com/pedro-chavez-campos/curve-fitting-regression-scipy)** — `Python` `SciPy` `NumPy` `Matplotlib`  
+   Linear, multivariate, MRI aorta circle fitting, and nonlinear Gaussian regression (`0.60%–2.39%` error) with residual & noise-sensitivity plots.
+4. **[biomedical-image-masking-numpy](https://github.com/pedro-chavez-campos/biomedical-image-masking-numpy)** — `Python` `NumPy` `PIL`  
+   Zero-loop RGBA image segmentation CLI (sample PNG included): channel splitting, zero-copy ROI views, boolean thresholding, and alpha masks.
+5. **[emg-envelope-ai-audit-pytest](https://github.com/pedro-chavez-campos/emg-envelope-ai-audit-pytest)** — `Case Study` `Prompt Engineering` `OpenCode`  
+   Documented prompt iteration (V1–Final) and archived **28/28 `pytest`** audit log of AI-generated EMG envelope estimators.
 
-## Projetos em Destaque
+## Tech Stack
 
-*(Links serão adicionados conforme os repositórios forem publicados.)*
+- **Data & Automation:** Python (`pandas`, `NumPy`, `SciPy`, `Matplotlib`, `pytest`), SQL, Excel, Power BI, Linux/Bash
+- **Programming & Web:** Python, C, HTML, CSS, Git
+- **Systems & Support:** Windows, hardware & peripheral maintenance, networking basics, troubleshooting
 
-1. **Análise de Dados Biomédicos (EMG)** — `Python`, `pandas`, `NumPy`, `pytest`
-   Extração, estruturação e análise vetorizada de dados reais de eletromiografia de alta densidade, com validação por testes automatizados.
-2. **Pipeline de ETL e Segmentação de Dados Clínicos** — `Linux/Bash`
-   Padronização de separadores decimais em CSVs e automação do processamento de 300 formulários de pacientes (`sed`, `grep`, `awk`, `paste`).
-3. **Estimadores de Sinal EMG & Validação de Código Gerado por IA** — `Python`, `pytest`
-   Especificação técnica, revisão manual de código gerado por agente de IA (OpenCode) e validação com 28 testes em `pytest`.
-4. **Investigação de Falha via Logs e Inventário** — `Linux/Bash`
-   Cruzamento de logs de sistema, inventário de equipamentos e ordens de serviço em simulação hospitalar para identificar causa raiz.
-5. **Simulação e Análise Numérica** — `Python`
-   Estimativa de débito cardíaco por termodiluição e simulação de modelos dinâmicos (`SIR`, `Lotka-Volterra`, `FitzHugh-Nagumo`) com Euler, RK2 e RK4.
+## Background
 
-## Contato
-
-- **LinkedIn:** [linkedin.com/in/pedro-chavez-campos](https://www.linkedin.com/in/pedro-chavez-campos/)
-- **E-mail:** pedrocampos2005@gmail.com
+- **UFABC:** B.Sc. in Science & Technology (expected Dec 2027) progressing into **B.Sc. in Computer Science** (evening shift, expected Dec 2029).
+- **Atento (05/2024 – 03/2025):** B2B Support Specialist focused on **Data Quality**, record validation, Excel operational tracking, and internal systems support.
